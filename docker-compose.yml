@@ -1,0 +1,11 @@
+services:
+  music-assistant:
+    image: ghcr.io/music-assistant/server:stable
+    container_name: music-assistant
+    restart: unless-stopped
+    network_mode: host
+    environment:
+      - TZ=Asia/Shanghai
+    volumes:
+      - /home/guosq/musicassistant/data:/data
+      - /home/guosq/musicassistant/media:/media/local
